@@ -1,0 +1,961 @@
+ticket_id,ticket_text,category,priority,timestamp
+TCK-10837,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Low,2026-05-14 22:21:58
+TCK-10478,Where is my order? The expected delivery date was yesterday and it has not arrived.,Delivery Issue,High,2026-04-28 12:05:53
+TCK-10351,My package was returned to the sender. Can you please reship it to my office address?,Delivery Issue,High,2026-05-14 21:26:19
+TCK-10894,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-05-26 09:43:58
+TCK-10924,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-05-18 20:41:43
+TCK-10262,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-18 20:58:55
+TCK-10216,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-05-12 14:11:06
+TCK-10335,The tracking link provided in the email is not working and shows an invalid page.,Delivery Issue,Low,2026-05-04 21:00:50
+TCK-10087,My screen goes blank when I click on the analytics tab.,Technical Issue,Medium,2026-05-05 00:08:59
+TCK-10879,Where can I read reviews or testimonials from other enterprise customers?,General Inquiry,Low,2026-04-29 13:22:30
+TCK-10577,How do I log out of all active sessions on other devices?,Account Access,Low,2026-05-02 12:34:32
+TCK-10068,My screen goes blank when I click on the analytics tab.,Technical Issue,Medium,2026-05-23 16:03:06
+TCK-10219,I want to update my billing information. How do I change my credit card details?,Payment Problem,Low,2026-05-07 02:52:10
+TCK-10956,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-14 05:42:53
+TCK-10583,I am unable to accept the organization invitation link; it says it has expired.,Account Access,High,2026-05-19 17:02:02
+TCK-10543,I am unable to accept the organization invitation link; it says it has expired.,Account Access,Medium,2026-05-09 15:04:24
+TCK-10031,My database integration is failing with a timeout error: {error_msg}.,Technical Issue,High,2026-05-09 11:08:25
+TCK-10465,The delivery driver left the package in the rain and the contents are ruined.,Delivery Issue,Medium,2026-05-21 02:46:00
+TCK-10786,I purchased this product by mistake. I have not opened the packaging. Can I get a refund?,Refund Request,Medium,2026-05-17 21:33:20
+TCK-10909,"Do you offer special discounts for educational institutions, non-profits, or students?",General Inquiry,Low,2026-05-02 00:13:34
+TCK-10914,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-15 23:23:00
+TCK-10121,The server log shows a database connection pool depletion error. Urgent attention needed.,Technical Issue,High,2026-05-15 09:57:59
+TCK-10737,The service was down for half the month. I demand a partial refund for the outage period.,Refund Request,Medium,2026-04-29 07:15:15
+TCK-10343,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-23 09:30:49
+TCK-10721,The refund went to my expired card. How can I redirect it to my new bank account?,Refund Request,Medium,2026-05-04 14:27:20
+TCK-10024,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Medium,2026-05-19 22:22:14
+TCK-10232,I am unable to remove my old credit card from the payment settings screen.,Payment Problem,Low,2026-05-10 12:30:07
+TCK-10487,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,Medium,2026-05-14 10:51:01
+TCK-10950,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-05-18 09:18:56
+TCK-10071,The system is unresponsive and all requests are failing.,Technical Issue,High,2026-05-02 01:41:46
+TCK-10603,The login page is reloading indefinitely when I enter my correct password.,Account Access,Low,2026-05-10 19:40:43
+TCK-10108,How do I configure the webhook integration for my custom domain?,Technical Issue,Low,2026-05-23 04:03:33
+TCK-10623,My account has been locked due to too many failed login attempts. Help!,Account Access,Medium,2026-05-13 00:08:43
+TCK-10166,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,High,2026-05-07 03:48:06
+TCK-10831,I want to partner with your company. Who can I contact for business development?,General Inquiry,Low,2026-04-28 05:39:49
+TCK-10709,I want to dispute this charge and request a refund because the service is unusable.,Refund Request,High,2026-05-07 13:22:09
+TCK-10317,I want to update my billing information. How do I change my credit card details?,Payment Problem,Medium,2026-05-02 23:59:25
+TCK-10060,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Medium,2026-05-15 14:51:54
+TCK-10169,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-25 10:30:13
+TCK-10917,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Low,2026-05-17 22:25:06
+TCK-10530,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Low,2026-05-23 01:15:08
+TCK-10040,Where can I find the API documentation for setting up authentication?,Technical Issue,Low,2026-05-03 01:15:39
+TCK-10663,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,Medium,2026-05-12 23:35:44
+TCK-10650,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,Low,2026-05-24 20:27:40
+TCK-10159,I am getting a syntax error on line 108 when running the latest update.,Technical Issue,Medium,2026-05-25 15:31:47
+TCK-10946,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-01 14:48:35
+TCK-10291,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Medium,2026-04-29 10:14:23
+TCK-10137,Is there a known service outage? None of our users can access the app features.,Technical Issue,High,2026-04-30 20:40:46
+TCK-10751,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Medium,2026-05-17 04:13:44
+TCK-10666,I want a full refund for order ORDER-77492 because the product did not meet my expectations.,Refund Request,Low,2026-05-27 08:45:55
+TCK-10888,I have some feedback about the user experience of the new dashboard interface.,General Inquiry,Low,2026-05-13 14:17:30
+TCK-10910,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-13 05:47:14
+TCK-10245,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-09 07:16:10
+TCK-10299,I want to update my billing information. How do I change my credit card details?,Payment Problem,Low,2026-05-21 08:42:02
+TCK-10440,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,Low,2026-05-24 18:12:25
+TCK-10524,My account has been locked due to too many failed login attempts. Help!,Account Access,High,2026-05-18 01:06:10
+TCK-10140,Is there a known service outage? None of our users can access the app features.,Technical Issue,Medium,2026-05-03 02:10:53
+TCK-10706,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-05-07 09:20:58
+TCK-10668,The refund went to my expired card. How can I redirect it to my new bank account?,Refund Request,Medium,2026-05-25 12:51:10
+TCK-10077,My database integration is failing with a timeout error: {error_msg}.,Technical Issue,High,2026-05-11 00:19:38
+TCK-10261,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-25 08:37:54
+TCK-10236,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,High,2026-04-28 21:14:11
+TCK-10757,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,Medium,2026-05-25 07:14:56
+TCK-10175,"I received a notification of automated renewal payment, but I wanted to cancel first.",Payment Problem,Medium,2026-05-19 15:36:54
+TCK-10267,I noticed an unauthorized charge of $99.99 on my bank statement from your company.,Payment Problem,High,2026-05-12 05:47:33
+TCK-10458,I received the wrong items in my package. I ordered a ergonomic office chair but got a {item_b}.,Delivery Issue,Medium,2026-05-25 01:05:34
+TCK-10064,"The API endpoints are extremely slow, returning response times of over 45 seconds.",Technical Issue,High,2026-04-30 22:30:41
+TCK-10850,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-21 07:23:02
+TCK-10550,Is it possible to log in using our company SAML Single Sign-On (SSO)?,Account Access,Medium,2026-05-14 11:05:41
+TCK-10576,I am unable to accept the organization invitation link; it says it has expired.,Account Access,High,2026-05-09 04:43:50
+TCK-10793,The refund went to my expired card. How can I redirect it to my new bank account?,Refund Request,High,2026-04-28 14:17:13
+TCK-10651,I want a full refund for order ORD-2026-9832 because the product did not meet my expectations.,Refund Request,High,2026-05-25 11:47:08
+TCK-10636,How do I update my login email address? I no longer have access to my old email.,Account Access,Medium,2026-05-19 08:03:24
+TCK-10324,I want to add special delivery instructions for the courier.,Delivery Issue,Medium,2026-05-17 15:14:29
+TCK-10689,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Medium,2026-05-20 11:45:01
+TCK-10449,The delivery driver left the package in the rain and the contents are ruined.,Delivery Issue,Medium,2026-04-28 18:23:11
+TCK-10089,How do I configure the webhook integration for my custom domain?,Technical Issue,Low,2026-04-30 10:49:09
+TCK-10661,I want to dispute this charge and request a refund because the service is unusable.,Refund Request,Medium,2026-05-14 06:11:04
+TCK-10210,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-04-29 10:42:09
+TCK-10916,I want to partner with your company. Who can I contact for business development?,General Inquiry,Low,2026-04-30 13:30:36
+TCK-10282,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-05-26 02:57:11
+TCK-10500,My account has been locked due to too many failed login attempts. Help!,Account Access,High,2026-05-19 10:18:59
+TCK-10494,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-24 21:28:45
+TCK-10255,I was charged taxes even though my organization is tax-exempt. Here is our certificate.,Payment Problem,Medium,2026-05-02 08:55:12
+TCK-10596,I want to delete my account permanently and remove all my personal details.,Account Access,Low,2026-05-18 02:22:35
+TCK-10622,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-19 02:23:26
+TCK-10729,The service was down for half the month. I demand a partial refund for the outage period.,Refund Request,Medium,2026-04-30 00:57:18
+TCK-10681,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,High,2026-05-16 05:55:39
+TCK-10097,The app keeps crashing on iOS when I tap the dashboard tab. Please debug this.,Technical Issue,Medium,2026-05-24 22:20:08
+TCK-10606,How do I update my login email address? I no longer have access to my old email.,Account Access,Medium,2026-05-05 06:11:47
+TCK-10424,"My package with tracking number UPS-0012A34 was marked as delivered, but I haven't received it.",Delivery Issue,Medium,2026-05-18 04:26:36
+TCK-10815,Do you have an affiliate program or referral rewards system for existing users?,General Inquiry,Low,2026-05-17 07:27:18
+TCK-10519,The login page is reloading indefinitely when I enter my correct password.,Account Access,Medium,2026-05-14 11:22:09
+TCK-10771,I want a full refund for order INV-6652 because the product did not meet my expectations.,Refund Request,Low,2026-05-07 07:19:41
+TCK-10287,I noticed an unauthorized charge of $299.00 on my bank statement from your company.,Payment Problem,High,2026-05-25 02:58:22
+TCK-10598,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Low,2026-05-02 11:20:01
+TCK-10763,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Medium,2026-05-19 13:53:13
+TCK-10073,The app keeps crashing on iOS when I tap the dashboard tab. Please debug this.,Technical Issue,Medium,2026-04-30 02:54:45
+TCK-10560,I forgot my password and the reset link is not arriving in my email inbox.,Account Access,High,2026-05-04 18:00:05
+TCK-10045,The server log shows a database connection pool depletion error. Urgent attention needed.,Technical Issue,High,2026-05-22 03:17:26
+TCK-10571,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Low,2026-04-30 18:39:02
+TCK-10199,The promo code WELCOME20 is not applying the discount at checkout. Please help.,Payment Problem,Low,2026-05-03 16:29:44
+TCK-10898,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Low,2026-05-25 22:23:33
+TCK-10281,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-10 08:01:37
+TCK-10491,I am unable to accept the organization invitation link; it says it has expired.,Account Access,Medium,2026-05-01 03:35:29
+TCK-10533,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-05 12:39:56
+TCK-10266,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Medium,2026-04-30 02:15:27
+TCK-10619,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,Medium,2026-05-11 08:31:11
+TCK-10251,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-12 19:26:19
+TCK-10322,I need to change my shipping address for order ID-9081273 before it ships out.,Delivery Issue,High,2026-05-16 02:42:31
+TCK-10327,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,Low,2026-05-21 06:16:15
+TCK-10345,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-27 11:11:27
+TCK-10617,I am getting an 'Access Denied' error message when trying to view my profile page.,Account Access,Low,2026-05-03 05:00:00
+TCK-10719,Where is my money? It has been over 3 days since my refund request was approved.,Refund Request,High,2026-05-23 20:39:42
+TCK-10356,Do you ship to military bases or international PO boxes?,Delivery Issue,Low,2026-05-04 10:32:34
+TCK-10604,My IP address seems to be blocked from accessing the site. I get a 403 Forbidden error.,Account Access,Medium,2026-04-30 06:37:32
+TCK-10698,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-04-28 18:50:41
+TCK-10579,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-23 23:57:02
+TCK-10903,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-15 00:02:41
+TCK-10827,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Medium,2026-05-01 00:35:54
+TCK-10507,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-04-30 11:53:12
+TCK-10862,What are your business hours and customer support availability during holidays?,General Inquiry,Medium,2026-05-24 06:30:35
+TCK-10061,I found a bug in the settings page where it doesn't save the dark mode preference.,Technical Issue,Low,2026-05-19 09:49:05
+TCK-10865,What are your business hours and customer support availability during holidays?,General Inquiry,Low,2026-05-18 09:27:09
+TCK-10959,"Do you offer special discounts for educational institutions, non-profits, or students?",General Inquiry,Low,2026-05-04 08:51:43
+TCK-10450,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,Low,2026-05-10 11:23:52
+TCK-10744,Where is my money? It has been over 10 days since my refund request was approved.,Refund Request,Medium,2026-05-23 20:47:22
+TCK-10067,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,Medium,2026-05-11 00:14:53
+TCK-10870,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-05-15 14:26:06
+TCK-10364,I need to change my shipping address for order ID-9081273 before it ships out.,Delivery Issue,High,2026-05-25 09:30:10
+TCK-10568,I want to delete my account permanently and remove all my personal details.,Account Access,Medium,2026-05-27 08:06:13
+TCK-10546,Is it possible to log in using our company SAML Single Sign-On (SSO)?,Account Access,Medium,2026-05-01 13:31:12
+TCK-10900,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-05-01 01:26:24
+TCK-10426,The shipment is delayed. It has been stuck at the sorting facility for 3 days.,Delivery Issue,Medium,2026-05-04 16:37:12
+TCK-10847,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Low,2026-05-09 10:05:41
+TCK-10293,I was charged taxes even though my organization is tax-exempt. Here is our certificate.,Payment Problem,Medium,2026-05-01 22:12:07
+TCK-10111,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Medium,2026-05-24 08:21:03
+TCK-10412,My package was returned to the sender. Can you please reship it to my office address?,Delivery Issue,High,2026-05-26 10:10:03
+TCK-10731,"I cancelled my subscription last week, but I have not received my refund yet.",Refund Request,Medium,2026-05-04 03:57:33
+TCK-10307,I am unable to remove my old credit card from the payment settings screen.,Payment Problem,Low,2026-04-27 13:08:22
+TCK-10372,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,High,2026-05-04 03:09:28
+TCK-10535,How do I update my login email address? I no longer have access to my old email.,Account Access,Medium,2026-05-09 00:32:28
+TCK-10193,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-17 19:59:37
+TCK-10366,"My package with tracking number UPS-0012A34 was marked as delivered, but I haven't received it.",Delivery Issue,High,2026-05-24 23:09:13
+TCK-10908,How does your subscription model compare to your competitor's offering?,General Inquiry,Low,2026-04-28 18:23:45
+TCK-10599,My account has been locked due to too many failed login attempts. Help!,Account Access,High,2026-05-11 20:14:38
+TCK-10381,My package was returned to the sender. Can you please reship it to my office address?,Delivery Issue,High,2026-05-13 22:25:49
+TCK-10632,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-01 16:14:48
+TCK-10138,The system is unresponsive and all requests are failing.,Technical Issue,High,2026-05-22 05:17:57
+TCK-10515,My account has been locked due to too many failed login attempts. Help!,Account Access,High,2026-05-24 13:52:22
+TCK-10443,Where is my order? The expected delivery date was yesterday and it has not arrived.,Delivery Issue,Medium,2026-05-14 13:29:46
+TCK-10892,What are your business hours and customer support availability during holidays?,General Inquiry,Medium,2026-05-08 18:15:57
+TCK-10717,I want to dispute this charge and request a refund because the service is unusable.,Refund Request,Medium,2026-05-12 21:10:40
+TCK-10713,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,High,2026-05-10 07:48:10
+TCK-10531,I forgot my password and the reset link is not arriving in my email inbox.,Account Access,Medium,2026-05-03 20:28:54
+TCK-10486,My IP address seems to be blocked from accessing the site. I get a 403 Forbidden error.,Account Access,High,2026-05-22 05:56:08
+TCK-10856,Do you plan to release a desktop application for macOS and Windows soon?,General Inquiry,Low,2026-04-27 19:14:10
+TCK-10532,The login page is reloading indefinitely when I enter my correct password.,Account Access,High,2026-05-05 08:49:49
+TCK-10897,Are your services compliant with GDPR and HIPAA regulations?,General Inquiry,Medium,2026-05-24 08:08:03
+TCK-10079,I found a bug in the settings page where it doesn't save the dark mode preference.,Technical Issue,Low,2026-05-24 04:58:26
+TCK-10939,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-04 23:23:18
+TCK-10845,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-11 19:43:21
+TCK-10588,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-06 18:27:00
+TCK-10451,"My package with tracking number FEDEX-839210 was marked as delivered, but I haven't received it.",Delivery Issue,High,2026-05-12 11:47:30
+TCK-10616,How do I log out of all active sessions on other devices?,Account Access,Medium,2026-05-22 15:00:56
+TCK-10537,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,High,2026-05-12 12:21:17
+TCK-10452,Why does my tracking status say 'Address Undeliverable'? It is correct.,Delivery Issue,Medium,2026-04-27 18:54:44
+TCK-10066,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,Medium,2026-05-13 12:46:32
+TCK-10142,How do I configure the webhook integration for my custom domain?,Technical Issue,Low,2026-05-10 09:05:21
+TCK-10200,I was charged taxes even though my organization is tax-exempt. Here is our certificate.,Payment Problem,Medium,2026-05-16 14:51:55
+TCK-10362,How can I track my shipment? I did not receive a tracking number.,Delivery Issue,Medium,2026-05-12 03:47:45
+TCK-10704,I want a full refund for order INV-6652 because the product did not meet my expectations.,Refund Request,Low,2026-05-02 19:50:10
+TCK-10637,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-14 05:11:14
+TCK-10278,I was double-billed for my subscription this month. Please investigate order {order_id}.,Payment Problem,High,2026-05-26 07:38:19
+TCK-10360,I received a damaged item. The box was torn and the product inside is broken.,Delivery Issue,High,2026-05-14 06:24:42
+TCK-10211,Can you split my subscription payment between two different credit cards?,Payment Problem,Medium,2026-05-09 11:54:16
+TCK-10802,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-17 00:28:18
+TCK-10276,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-05 02:47:00
+TCK-10050,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Medium,2026-05-13 05:28:04
+TCK-10697,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,Medium,2026-05-17 17:06:11
+TCK-10214,Why was I charged $15.00 when my plan is supposed to be free trial?,Payment Problem,Medium,2026-05-15 09:35:33
+TCK-10592,My user account role was changed accidentally and I lost admin privileges.,Account Access,High,2026-05-18 20:07:44
+TCK-10740,The refund went to my expired card. How can I redirect it to my new bank account?,Refund Request,Medium,2026-05-21 12:57:45
+TCK-10867,"Do you offer special discounts for educational institutions, non-profits, or students?",General Inquiry,Low,2026-05-22 22:45:06
+TCK-10555,Is it possible to log in using our company SAML Single Sign-On (SSO)?,Account Access,Low,2026-05-13 18:26:24
+TCK-10313,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-21 00:31:43
+TCK-10955,Are your services compliant with GDPR and HIPAA regulations?,General Inquiry,Low,2026-05-26 01:33:20
+TCK-10463,Where is my order? The expected delivery date was yesterday and it has not arrived.,Delivery Issue,High,2026-05-22 08:43:31
+TCK-10674,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-04-29 22:40:56
+TCK-10034,The app keeps crashing on iOS when I tap the dashboard tab. Please debug this.,Technical Issue,Medium,2026-05-04 04:58:00
+TCK-10032,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Medium,2026-05-10 05:54:53
+TCK-10715,Where is my money? It has been over 14 days since my refund request was approved.,Refund Request,High,2026-05-11 22:32:40
+TCK-10303,The promo code SPRINGCLEAN is not applying the discount at checkout. Please help.,Payment Problem,Medium,2026-05-16 22:21:33
+TCK-10468,"My package with tracking number FEDEX-839210 was marked as delivered, but I haven't received it.",Delivery Issue,High,2026-05-07 17:54:14
+TCK-10295,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-05-10 13:48:06
+TCK-10549,My account has been locked due to too many failed login attempts. Help!,Account Access,Medium,2026-05-08 06:29:29
+TCK-10466,Can I schedule a specific delivery window for my package next week?,Delivery Issue,Low,2026-04-29 16:42:49
+TCK-10110,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Medium,2026-05-03 02:16:57
+TCK-10078,I found a bug in the settings page where it doesn't save the dark mode preference.,Technical Issue,Medium,2026-05-01 03:37:42
+TCK-10755,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,Low,2026-04-27 19:45:22
+TCK-10260,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,Medium,2026-05-21 07:42:49
+TCK-10083,My database integration is failing with a timeout error: {error_msg}.,Technical Issue,High,2026-05-20 20:37:18
+TCK-10496,Is it possible to log in using our company SAML Single Sign-On (SSO)?,Account Access,Low,2026-05-12 20:07:37
+TCK-10315,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-05-05 04:19:21
+TCK-10329,Do you ship to military bases or international PO boxes?,Delivery Issue,Low,2026-05-24 06:49:44
+TCK-10363,I need to change my shipping address for order ID-9081273 before it ships out.,Delivery Issue,Medium,2026-05-02 16:03:31
+TCK-10484,How do I log out of all active sessions on other devices?,Account Access,Low,2026-05-13 15:51:06
+TCK-10409,I received a damaged item. The box was torn and the product inside is broken.,Delivery Issue,Medium,2026-05-07 10:52:49
+TCK-10003,My screen goes blank when I click on the analytics tab.,Technical Issue,Medium,2026-05-23 23:11:48
+TCK-10102,The website is down and throwing a 502 Bad Gateway error when I try to open the dashboard.,Technical Issue,High,2026-05-24 19:44:01
+TCK-10352,I received the wrong items in my package. I ordered a mechanical keyboard but got a {item_b}.,Delivery Issue,High,2026-05-23 06:39:08
+TCK-10437,The shipment is delayed. It has been stuck at the sorting facility for 3 days.,Delivery Issue,Medium,2026-05-02 00:25:10
+TCK-10248,I want to update my billing information. How do I change my credit card details?,Payment Problem,Low,2026-05-24 05:02:51
+TCK-10209,"My account has been suspended due to a payment failure, but I updated my card details.",Payment Problem,High,2026-04-30 19:44:41
+TCK-10006,How do I configure the webhook integration for my custom domain?,Technical Issue,Medium,2026-05-07 03:27:40
+TCK-10055,Where can I find the API documentation for setting up authentication?,Technical Issue,Medium,2026-05-23 08:26:46
+TCK-10695,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,High,2026-05-24 19:39:10
+TCK-10836,How does your subscription model compare to your competitor's offering?,General Inquiry,Low,2026-05-11 05:35:11
+TCK-10614,I am getting an 'Access Denied' error message when trying to view my profile page.,Account Access,Medium,2026-05-11 00:29:44
+TCK-10871,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Low,2026-05-09 07:09:22
+TCK-10098,The server log shows a database connection pool depletion error. Urgent attention needed.,Technical Issue,High,2026-05-10 03:36:45
+TCK-10629,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,High,2026-04-28 18:25:18
+TCK-10205,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-15 21:30:45
+TCK-10334,How can I track my shipment? I did not receive a tracking number.,Delivery Issue,Low,2026-05-15 23:57:54
+TCK-10693,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,Medium,2026-05-12 00:25:54
+TCK-10921,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-02 16:25:49
+TCK-10508,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-14 03:55:57
+TCK-10469,My package was returned to the sender. Can you please reship it to my office address?,Delivery Issue,High,2026-05-09 21:30:01
+TCK-10833,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-20 17:46:54
+TCK-10026,"The API endpoints are extremely slow, returning response times of over 15 seconds.",Technical Issue,Medium,2026-04-30 04:58:15
+TCK-10085,The app keeps crashing on iOS when I tap the dashboard tab. Please debug this.,Technical Issue,High,2026-05-16 10:40:22
+TCK-10011,My database integration is failing with a timeout error: {error_msg}.,Technical Issue,High,2026-05-13 19:57:34
+TCK-10378,Why does my tracking status say 'Address Undeliverable'? It is correct.,Delivery Issue,Low,2026-05-23 06:17:11
+TCK-10319,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-11 15:50:31
+TCK-10528,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,High,2026-05-04 04:04:25
+TCK-10498,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-10 19:48:59
+TCK-10520,I want to delete my account permanently and remove all my personal details.,Account Access,Low,2026-05-16 12:27:45
+TCK-10454,The delivery driver left the package in the rain and the contents are ruined.,Delivery Issue,High,2026-05-04 09:05:40
+TCK-10119,The server log shows a database connection pool depletion error. Urgent attention needed.,Technical Issue,High,2026-05-01 03:27:50
+TCK-10347,I need to change my shipping address for order ORD-2026-9832 before it ships out.,Delivery Issue,High,2026-05-02 06:29:35
+TCK-10358,Where is my order? The expected delivery date was yesterday and it has not arrived.,Delivery Issue,Medium,2026-05-20 01:51:28
+TCK-10030,My screen goes blank when I click on the analytics tab.,Technical Issue,Medium,2026-05-19 18:23:59
+TCK-10056,The system is unresponsive and all requests are failing.,Technical Issue,High,2026-05-20 13:32:33
+TCK-10482,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,High,2026-05-16 22:21:23
+TCK-10332,How can I track my shipment? I did not receive a tracking number.,Delivery Issue,Medium,2026-05-16 01:59:31
+TCK-10779,You promised a refund for the shipping fee since delivery was extremely late.,Refund Request,Low,2026-04-28 13:09:46
+TCK-10830,Are your services compliant with GDPR and HIPAA regulations?,General Inquiry,Medium,2026-05-13 15:43:48
+TCK-10197,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Medium,2026-05-13 19:25:04
+TCK-10423,"My package with tracking number TRACK-9021 was marked as delivered, but I haven't received it.",Delivery Issue,High,2026-04-29 00:05:30
+TCK-10082,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Low,2026-05-08 23:12:02
+TCK-10300,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-17 07:33:31
+TCK-10936,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-11 15:13:26
+TCK-10594,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-21 15:27:19
+TCK-10310,"My account has been suspended due to a payment failure, but I updated my card details.",Payment Problem,High,2026-05-21 16:35:06
+TCK-10843,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-04 13:48:39
+TCK-10240,The promo code BLACKFRIDAY is not applying the discount at checkout. Please help.,Payment Problem,Low,2026-05-22 13:42:46
+TCK-10887,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-16 09:11:56
+TCK-10212,Why was I charged $49.00 when my plan is supposed to be free trial?,Payment Problem,Medium,2026-05-09 01:43:25
+TCK-10688,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,High,2026-04-29 09:08:12
+TCK-10685,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,Medium,2026-05-13 22:51:41
+TCK-10781,I want to dispute this charge and request a refund because the service is unusable.,Refund Request,High,2026-05-01 00:53:03
+TCK-10228,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,Medium,2026-05-19 19:26:01
+TCK-10821,How does your subscription model compare to your competitor's offering?,General Inquiry,Low,2026-05-16 08:20:22
+TCK-10308,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,Medium,2026-05-19 22:02:24
+TCK-10848,Are your services compliant with GDPR and HIPAA regulations?,General Inquiry,Low,2026-05-13 21:05:22
+TCK-10457,The tracking link provided in the email is not working and shows an invalid page.,Delivery Issue,Low,2026-05-05 03:11:37
+TCK-10877,Do you plan to release a desktop application for macOS and Windows soon?,General Inquiry,Low,2026-05-13 13:45:24
+TCK-10328,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-23 15:17:25
+TCK-10425,The delivery driver left the package in the rain and the contents are ruined.,Delivery Issue,High,2026-05-19 00:35:10
+TCK-10940,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-15 19:01:29
+TCK-10333,I need to change my shipping address for order ID-9081273 before it ships out.,Delivery Issue,High,2026-05-20 10:51:21
+TCK-10008,The app keeps crashing on iOS when I tap the dashboard tab. Please debug this.,Technical Issue,High,2026-05-26 02:20:34
+TCK-10156,My screen goes blank when I click on the analytics tab.,Technical Issue,Medium,2026-05-05 22:33:18
+TCK-10517,How do I log out of all active sessions on other devices?,Account Access,Low,2026-05-26 17:59:45
+TCK-10645,Where is my money? It has been over 5 days since my refund request was approved.,Refund Request,Medium,2026-05-24 05:34:31
+TCK-10612,How do I update my login email address? I no longer have access to my old email.,Account Access,High,2026-05-01 05:22:35
+TCK-10389,The shipment is delayed. It has been stuck at the sorting facility for 30 days.,Delivery Issue,Medium,2026-04-28 16:57:15
+TCK-10746,The refund went to my expired card. How can I redirect it to my new bank account?,Refund Request,Medium,2026-05-10 17:40:36
+TCK-10542,I am getting an 'Access Denied' error message when trying to view my profile page.,Account Access,Low,2026-05-07 04:27:47
+TCK-10768,The refund went to my expired card. How can I redirect it to my new bank account?,Refund Request,Medium,2026-05-23 00:03:29
+TCK-10552,I am getting an 'Access Denied' error message when trying to view my profile page.,Account Access,Medium,2026-05-08 22:29:59
+TCK-10896,What are your business hours and customer support availability during holidays?,General Inquiry,Low,2026-05-19 08:43:39
+TCK-10669,I want to dispute this charge and request a refund because the service is unusable.,Refund Request,High,2026-05-05 05:26:45
+TCK-10502,My account has been locked due to too many failed login attempts. Help!,Account Access,High,2026-05-01 21:00:05
+TCK-10797,Where is my money? It has been over 5 days since my refund request was approved.,Refund Request,Medium,2026-05-02 23:16:19
+TCK-10635,Is it possible to log in using our company SAML Single Sign-On (SSO)?,Account Access,Low,2026-05-03 13:48:53
+TCK-10406,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-01 22:36:21
+TCK-10742,I did not sign up for this auto-renewal. Please cancel it and refund the charge.,Refund Request,High,2026-05-11 23:27:02
+TCK-10229,The promo code WELCOME20 is not applying the discount at checkout. Please help.,Payment Problem,Medium,2026-05-22 19:40:39
+TCK-10320,My transactions are failing with payment error code {code}. What does this mean?,Payment Problem,Medium,2026-05-17 15:52:47
+TCK-10716,I purchased this product by mistake. I have not opened the packaging. Can I get a refund?,Refund Request,Medium,2026-05-07 13:17:41
+TCK-10213,I noticed an unauthorized charge of $15.00 on my bank statement from your company.,Payment Problem,High,2026-05-24 20:52:14
+TCK-10080,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,High,2026-05-23 17:37:45
+TCK-10149,My screen goes blank when I click on the analytics tab.,Technical Issue,Medium,2026-05-07 01:21:40
+TCK-10297,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-18 23:01:59
+TCK-10790,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Medium,2026-05-14 08:58:47
+TCK-10311,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,High,2026-04-29 23:55:50
+TCK-10441,I received the wrong items in my package. I ordered a leather wallet but got a {item_b}.,Delivery Issue,Medium,2026-05-18 00:33:20
+TCK-10306,"My account has been suspended due to a payment failure, but I updated my card details.",Payment Problem,High,2026-05-17 02:41:48
+TCK-10134,"The API endpoints are extremely slow, returning response times of over 10 seconds.",Technical Issue,Medium,2026-05-19 20:05:26
+TCK-10526,I want to delete my account permanently and remove all my personal details.,Account Access,Medium,2026-05-07 21:21:04
+TCK-10582,How do I log out of all active sessions on other devices?,Account Access,Low,2026-05-06 08:10:04
+TCK-10399,Why does my tracking status say 'Address Undeliverable'? It is correct.,Delivery Issue,Medium,2026-05-02 07:10:01
+TCK-10001,My screen goes blank when I click on the analytics tab.,Technical Issue,High,2026-05-10 20:13:51
+TCK-10810,I want to partner with your company. Who can I contact for business development?,General Inquiry,Low,2026-05-24 12:25:20
+TCK-10523,Is it possible to log in using our company SAML Single Sign-On (SSO)?,Account Access,Medium,2026-05-23 01:05:28
+TCK-10312,Why was I charged $299.00 when my plan is supposed to be free trial?,Payment Problem,Medium,2026-05-11 11:22:36
+TCK-10626,Is it possible to log in using our company SAML Single Sign-On (SSO)?,Account Access,Medium,2026-05-05 22:37:45
+TCK-10433,Do you ship to military bases or international PO boxes?,Delivery Issue,Low,2026-05-17 13:55:34
+TCK-10430,Can I schedule a specific delivery window for my package next week?,Delivery Issue,Low,2026-05-02 07:20:59
+TCK-10173,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-05-22 15:15:47
+TCK-10126,My screen goes blank when I click on the analytics tab.,Technical Issue,High,2026-05-24 16:06:36
+TCK-10747,The service was down for half the month. I demand a partial refund for the outage period.,Refund Request,Medium,2026-05-13 13:04:24
+TCK-10825,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-04-29 23:50:35
+TCK-10866,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-05-06 04:39:34
+TCK-10091,How do I configure the webhook integration for my custom domain?,Technical Issue,Low,2026-05-23 06:36:19
+TCK-10901,"Do you offer special discounts for educational institutions, non-profits, or students?",General Inquiry,Low,2026-05-15 22:31:50
+TCK-10182,I am unable to remove my old credit card from the payment settings screen.,Payment Problem,Low,2026-05-22 19:09:24
+TCK-10275,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-05-07 17:39:38
+TCK-10858,"Do you offer special discounts for educational institutions, non-profits, or students?",General Inquiry,Low,2026-04-27 22:26:57
+TCK-10070,How do I configure the webhook integration for my custom domain?,Technical Issue,Low,2026-05-20 10:51:07
+TCK-10292,"I received a notification of automated renewal payment, but I wanted to cancel first.",Payment Problem,Medium,2026-05-13 03:19:49
+TCK-10132,I am getting a syntax error on line 108 when running the latest update.,Technical Issue,Medium,2026-05-02 17:44:20
+TCK-10301,"My account has been suspended due to a payment failure, but I updated my card details.",Payment Problem,High,2026-05-02 13:39:58
+TCK-10382,My package was returned to the sender. Can you please reship it to my office address?,Delivery Issue,High,2026-05-01 03:31:43
+TCK-10145,How do I configure the webhook integration for my custom domain?,Technical Issue,Low,2026-05-03 02:32:08
+TCK-10762,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,Medium,2026-05-08 03:06:06
+TCK-10136,"The API endpoints are extremely slow, returning response times of over 5 seconds.",Technical Issue,Medium,2026-05-16 20:02:42
+TCK-10165,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-08 21:26:25
+TCK-10029,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Low,2026-05-07 19:31:35
+TCK-10881,Are your services compliant with GDPR and HIPAA regulations?,General Inquiry,Medium,2026-05-01 02:25:13
+TCK-10194,My transactions are failing with payment error code {code}. What does this mean?,Payment Problem,Medium,2026-05-24 00:05:19
+TCK-10353,The tracking link provided in the email is not working and shows an invalid page.,Delivery Issue,Low,2026-05-06 05:34:48
+TCK-10667,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-05-05 05:51:43
+TCK-10170,Why was I charged $15.00 when my plan is supposed to be free trial?,Payment Problem,High,2026-05-09 08:03:39
+TCK-10885,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-16 19:50:49
+TCK-10141,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Low,2026-05-06 03:50:42
+TCK-10174,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Medium,2026-05-09 14:08:08
+TCK-10007,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Low,2026-05-23 22:42:05
+TCK-10952,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-22 16:14:30
+TCK-10434,I received the wrong items in my package. I ordered a mechanical keyboard but got a {item_b}.,Delivery Issue,High,2026-05-02 02:34:53
+TCK-10074,My screen goes blank when I click on the analytics tab.,Technical Issue,Medium,2026-05-02 06:27:49
+TCK-10654,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-23 23:26:32
+TCK-10618,I want to delete my account permanently and remove all my personal details.,Account Access,Low,2026-05-19 03:44:40
+TCK-10239,"My account has been suspended due to a payment failure, but I updated my card details.",Payment Problem,High,2026-05-26 10:22:10
+TCK-10146,The app keeps crashing on iOS when I tap the dashboard tab. Please debug this.,Technical Issue,Medium,2026-05-06 17:15:23
+TCK-10760,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-05-12 14:06:51
+TCK-10235,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-05-27 02:53:11
+TCK-10221,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-12 03:10:04
+TCK-10431,My package was returned to the sender. Can you please reship it to my office address?,Delivery Issue,Medium,2026-05-24 06:09:02
+TCK-10787,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,Low,2026-05-16 01:25:10
+TCK-10133,The app keeps crashing on iOS when I tap the dashboard tab. Please debug this.,Technical Issue,Medium,2026-05-20 08:11:32
+TCK-10951,"Do you offer special discounts for educational institutions, non-profits, or students?",General Inquiry,Medium,2026-05-10 01:15:02
+TCK-10371,My package was returned to the sender. Can you please reship it to my office address?,Delivery Issue,Medium,2026-05-06 17:19:06
+TCK-10186,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,High,2026-05-08 17:14:15
+TCK-10042,The system is unresponsive and all requests are failing.,Technical Issue,High,2026-05-02 21:45:58
+TCK-10585,I am unable to accept the organization invitation link; it says it has expired.,Account Access,High,2026-04-29 12:37:21
+TCK-10109,The website is down and throwing a 400 Bad Request error when I try to open the dashboard.,Technical Issue,High,2026-05-02 12:29:08
+TCK-10766,I purchased this product by mistake. I have not opened the packaging. Can I get a refund?,Refund Request,Medium,2026-05-08 02:15:59
+TCK-10057,The server log shows a database connection pool depletion error. Urgent attention needed.,Technical Issue,High,2026-05-23 02:34:59
+TCK-10383,I received a damaged item. The box was torn and the product inside is broken.,Delivery Issue,Medium,2026-05-08 10:39:31
+TCK-10495,My IP address seems to be blocked from accessing the site. I get a 403 Forbidden error.,Account Access,High,2026-05-13 04:21:48
+TCK-10539,How do I update my login email address? I no longer have access to my old email.,Account Access,Medium,2026-05-25 04:23:07
+TCK-10025,The app keeps crashing on iOS when I tap the dashboard tab. Please debug this.,Technical Issue,High,2026-05-24 12:41:31
+TCK-10741,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Low,2026-05-11 13:03:07
+TCK-10798,I want a full refund for order ID-9081273 because the product did not meet my expectations.,Refund Request,Medium,2026-04-28 06:01:38
+TCK-10679,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,High,2026-04-29 23:24:05
+TCK-10889,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Low,2026-05-04 06:51:10
+TCK-10339,The shipment is delayed. It has been stuck at the sorting facility for 14 days.,Delivery Issue,Low,2026-04-28 05:40:47
+TCK-10052,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Low,2026-05-12 10:04:42
+TCK-10918,I want to partner with your company. Who can I contact for business development?,General Inquiry,Low,2026-05-01 05:25:06
+TCK-10883,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-06 04:45:42
+TCK-10607,I forgot my password and the reset link is not arriving in my email inbox.,Account Access,High,2026-05-26 23:40:20
+TCK-10265,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-16 22:39:23
+TCK-10522,I want to delete my account permanently and remove all my personal details.,Account Access,Low,2026-05-13 10:30:05
+TCK-10653,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-04-28 23:05:03
+TCK-10479,I received the wrong items in my package. I ordered a wireless headphones but got a {item_b}.,Delivery Issue,Medium,2026-05-19 19:51:01
+TCK-10405,"My package with tracking number UPS-0012A34 was marked as delivered, but I haven't received it.",Delivery Issue,High,2026-05-03 10:07:29
+TCK-10019,Where can I find the API documentation for setting up authentication?,Technical Issue,Low,2026-05-02 09:28:25
+TCK-10686,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,Low,2026-05-04 11:52:56
+TCK-10544,I forgot my password and the reset link is not arriving in my email inbox.,Account Access,Medium,2026-05-15 12:17:31
+TCK-10421,Can I schedule a specific delivery window for my package next week?,Delivery Issue,Low,2026-05-19 10:25:23
+TCK-10368,Why does my tracking status say 'Address Undeliverable'? It is correct.,Delivery Issue,Medium,2026-05-21 14:31:40
+TCK-10084,"The API endpoints are extremely slow, returning response times of over 30 seconds.",Technical Issue,Medium,2026-05-05 11:36:53
+TCK-10062,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,High,2026-04-30 14:23:39
+TCK-10395,The shipment is delayed. It has been stuck at the sorting facility for 3 days.,Delivery Issue,Medium,2026-05-23 14:05:08
+TCK-10273,I want to update my billing information. How do I change my credit card details?,Payment Problem,Low,2026-04-30 09:58:19
+TCK-10286,I am unable to remove my old credit card from the payment settings screen.,Payment Problem,Medium,2026-04-30 09:16:55
+TCK-10361,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,High,2026-05-18 02:09:15
+TCK-10355,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-09 04:23:08
+TCK-10935,What are your business hours and customer support availability during holidays?,General Inquiry,Low,2026-05-19 21:37:38
+TCK-10279,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-08 17:29:16
+TCK-10013,Is there a known service outage? None of our users can access the app features.,Technical Issue,High,2026-05-26 19:11:25
+TCK-10183,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-10 19:43:40
+TCK-10369,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-11 09:14:20
+TCK-10448,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-27 06:39:47
+TCK-10590,Is it possible to log in using our company SAML Single Sign-On (SSO)?,Account Access,Low,2026-05-10 18:07:08
+TCK-10224,"My account has been suspended due to a payment failure, but I updated my card details.",Payment Problem,High,2026-05-15 11:32:41
+TCK-10548,My user account role was changed accidentally and I lost admin privileges.,Account Access,High,2026-05-18 17:29:27
+TCK-10670,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-20 03:40:39
+TCK-10947,"Do you offer special discounts for educational institutions, non-profits, or students?",General Inquiry,Low,2026-05-14 17:24:49
+TCK-10553,I am getting an 'Access Denied' error message when trying to view my profile page.,Account Access,Low,2026-05-15 16:36:12
+TCK-10558,How do I log out of all active sessions on other devices?,Account Access,Low,2026-05-20 06:21:05
+TCK-10584,I forgot my password and the reset link is not arriving in my email inbox.,Account Access,High,2026-04-29 14:50:11
+TCK-10177,I was charged taxes even though my organization is tax-exempt. Here is our certificate.,Payment Problem,Medium,2026-05-18 23:26:02
+TCK-10707,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-05-27 04:13:19
+TCK-10602,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Medium,2026-05-14 14:33:35
+TCK-10923,Do you have an affiliate program or referral rewards system for existing users?,General Inquiry,Low,2026-05-15 22:24:08
+TCK-10886,Where can I read reviews or testimonials from other enterprise customers?,General Inquiry,Medium,2026-05-05 09:04:00
+TCK-10922,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Low,2026-05-16 16:48:47
+TCK-10164,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,High,2026-05-13 18:19:16
+TCK-10249,"My account has been suspended due to a payment failure, but I updated my card details.",Payment Problem,High,2026-05-19 12:27:00
+TCK-10732,I want a full refund for order INV-6652 because the product did not meet my expectations.,Refund Request,Low,2026-05-05 03:48:47
+TCK-10849,I want to partner with your company. Who can I contact for business development?,General Inquiry,Low,2026-05-21 05:05:00
+TCK-10376,The shipment is delayed. It has been stuck at the sorting facility for 7 days.,Delivery Issue,Medium,2026-05-17 15:53:41
+TCK-10413,"My package with tracking number DHL-7739281 was marked as delivered, but I haven't received it.",Delivery Issue,Medium,2026-05-04 12:22:20
+TCK-10075,The website is down and throwing a 502 Bad Gateway error when I try to open the dashboard.,Technical Issue,High,2026-05-02 19:06:22
+TCK-10114,The server log shows a database connection pool depletion error. Urgent attention needed.,Technical Issue,High,2026-04-29 22:59:01
+TCK-10545,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Low,2026-05-22 12:52:35
+TCK-10536,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-19 06:50:15
+TCK-10391,I received the wrong items in my package. I ordered a charging stand but got a {item_b}.,Delivery Issue,High,2026-04-30 13:27:06
+TCK-10105,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Medium,2026-05-09 08:24:38
+TCK-10115,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,Medium,2026-05-10 22:09:15
+TCK-10418,Where is my order? The expected delivery date was yesterday and it has not arrived.,Delivery Issue,High,2026-05-17 22:15:11
+TCK-10429,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,High,2026-05-19 12:24:55
+TCK-10410,The shipment is delayed. It has been stuck at the sorting facility for 14 days.,Delivery Issue,Medium,2026-05-07 23:24:00
+TCK-10093,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,Medium,2026-04-30 19:37:54
+TCK-10540,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-11 04:05:11
+TCK-10090,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Medium,2026-04-29 22:13:07
+TCK-10337,Can I schedule a specific delivery window for my package next week?,Delivery Issue,Low,2026-05-13 14:36:01
+TCK-10949,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-16 21:23:13
+TCK-10884,Where can I read reviews or testimonials from other enterprise customers?,General Inquiry,Low,2026-04-28 06:02:29
+TCK-10895,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Low,2026-05-13 08:03:17
+TCK-10581,Is it possible to log in using our company SAML Single Sign-On (SSO)?,Account Access,Low,2026-05-20 01:07:24
+TCK-10569,How do I update my login email address? I no longer have access to my old email.,Account Access,High,2026-05-17 17:08:06
+TCK-10586,How do I update my login email address? I no longer have access to my old email.,Account Access,Low,2026-05-22 12:15:50
+TCK-10095,The app keeps crashing on iOS when I tap the dashboard tab. Please debug this.,Technical Issue,High,2026-05-25 03:31:06
+TCK-10012,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,High,2026-05-02 04:28:52
+TCK-10397,The delivery driver left the package in the rain and the contents are ruined.,Delivery Issue,Low,2026-05-23 17:10:06
+TCK-10559,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-01 08:06:11
+TCK-10044,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Low,2026-05-10 06:40:08
+TCK-10043,I am getting a syntax error on line 12 when running the latest update.,Technical Issue,Medium,2026-04-27 15:34:46
+TCK-10330,My package was returned to the sender. Can you please reship it to my office address?,Delivery Issue,Medium,2026-05-19 14:18:48
+TCK-10168,I was charged taxes even though my organization is tax-exempt. Here is our certificate.,Payment Problem,Low,2026-05-01 00:38:58
+TCK-10501,I forgot my password and the reset link is not arriving in my email inbox.,Account Access,High,2026-05-11 10:16:03
+TCK-10840,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-05-20 06:47:40
+TCK-10573,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Medium,2026-05-20 07:32:44
+TCK-10724,I want to dispute this charge and request a refund because the service is unusable.,Refund Request,High,2026-05-07 07:13:29
+TCK-10101,I found a bug in the settings page where it doesn't save the dark mode preference.,Technical Issue,Low,2026-05-01 00:19:02
+TCK-10427,The shipment is delayed. It has been stuck at the sorting facility for 5 days.,Delivery Issue,Medium,2026-05-25 21:47:52
+TCK-10179,I want to update my billing information. How do I change my credit card details?,Payment Problem,Low,2026-05-24 02:06:56
+TCK-10445,The delivery driver left the package in the rain and the contents are ruined.,Delivery Issue,High,2026-05-02 17:52:55
+TCK-10417,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,High,2026-05-05 22:48:36
+TCK-10621,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,High,2026-05-01 02:04:31
+TCK-10846,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Medium,2026-05-08 15:47:23
+TCK-10631,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-24 06:30:49
+TCK-10178,I was charged taxes even though my organization is tax-exempt. Here is our certificate.,Payment Problem,Low,2026-05-21 23:54:28
+TCK-10396,I received a damaged item. The box was torn and the product inside is broken.,Delivery Issue,High,2026-05-15 12:03:30
+TCK-10835,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-09 02:38:21
+TCK-10761,I want to dispute this charge and request a refund because the service is unusable.,Refund Request,High,2026-05-11 19:32:32
+TCK-10778,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Medium,2026-05-19 22:30:30
+TCK-10384,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-16 18:48:59
+TCK-10258,The promo code DISCOUNT10 is not applying the discount at checkout. Please help.,Payment Problem,Medium,2026-04-29 16:49:41
+TCK-10514,My IP address seems to be blocked from accessing the site. I get a 403 Forbidden error.,Account Access,High,2026-05-13 17:41:36
+TCK-10336,Do you ship to military bases or international PO boxes?,Delivery Issue,Low,2026-05-03 14:53:10
+TCK-10589,I want to delete my account permanently and remove all my personal details.,Account Access,Medium,2026-04-29 19:29:39
+TCK-10016,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,Medium,2026-05-15 01:08:02
+TCK-10004,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,Medium,2026-04-29 00:49:41
+TCK-10480,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-15 01:23:15
+TCK-10257,"My account has been suspended due to a payment failure, but I updated my card details.",Payment Problem,High,2026-04-28 04:16:57
+TCK-10838,I want to partner with your company. Who can I contact for business development?,General Inquiry,Low,2026-05-22 09:16:23
+TCK-10807,Do you have an affiliate program or referral rewards system for existing users?,General Inquiry,Low,2026-05-13 01:24:01
+TCK-10678,I want to dispute this charge and request a refund because the service is unusable.,Refund Request,High,2026-05-17 01:37:25
+TCK-10483,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Medium,2026-05-12 13:17:40
+TCK-10394,"My package with tracking number USPS-984210984 was marked as delivered, but I haven't received it.",Delivery Issue,High,2026-05-21 09:44:52
+TCK-10223,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-04-29 11:38:51
+TCK-10180,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-20 12:50:03
+TCK-10290,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-21 11:06:42
+TCK-10676,Where is my money? It has been over 14 days since my refund request was approved.,Refund Request,High,2026-05-02 17:02:30
+TCK-10325,I received the wrong items in my package. I ordered a charging stand but got a {item_b}.,Delivery Issue,High,2026-04-27 14:47:14
+TCK-10788,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-15 19:36:49
+TCK-10010,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Medium,2026-05-10 23:32:31
+TCK-10250,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-08 16:23:41
+TCK-10023,How do I configure the webhook integration for my custom domain?,Technical Issue,Low,2026-05-23 10:07:00
+TCK-10357,I need to change my shipping address for order ID-9081273 before it ships out.,Delivery Issue,Medium,2026-05-19 19:14:13
+TCK-10222,I am unable to remove my old credit card from the payment settings screen.,Payment Problem,Low,2026-05-03 08:50:16
+TCK-10639,My IP address seems to be blocked from accessing the site. I get a 403 Forbidden error.,Account Access,High,2026-05-03 18:07:58
+TCK-10826,I want to partner with your company. Who can I contact for business development?,General Inquiry,Low,2026-05-26 20:38:20
+TCK-10944,How does your subscription model compare to your competitor's offering?,General Inquiry,Medium,2026-05-14 22:40:50
+TCK-10855,What are your business hours and customer support availability during holidays?,General Inquiry,Low,2026-05-01 02:23:59
+TCK-10341,The shipment is delayed. It has been stuck at the sorting facility for 10 days.,Delivery Issue,Medium,2026-05-10 08:34:21
+TCK-10432,How can I track my shipment? I did not receive a tracking number.,Delivery Issue,Low,2026-05-18 08:51:59
+TCK-10527,How do I update my login email address? I no longer have access to my old email.,Account Access,Low,2026-05-21 02:20:43
+TCK-10799,The service was down for half the month. I demand a partial refund for the outage period.,Refund Request,High,2026-05-02 09:21:06
+TCK-10791,"I cancelled my subscription last week, but I have not received my refund yet.",Refund Request,High,2026-05-23 13:45:00
+TCK-10204,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-07 18:24:02
+TCK-10605,My account has been locked due to too many failed login attempts. Help!,Account Access,High,2026-05-17 05:04:04
+TCK-10446,I received the wrong items in my package. I ordered a charging stand but got a {item_b}.,Delivery Issue,High,2026-05-11 00:21:14
+TCK-10238,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-10 00:48:03
+TCK-10094,How do I configure the webhook integration for my custom domain?,Technical Issue,Medium,2026-05-08 21:49:51
+TCK-10644,I did not sign up for this auto-renewal. Please cancel it and refund the charge.,Refund Request,High,2026-05-01 07:40:37
+TCK-10534,How do I log out of all active sessions on other devices?,Account Access,Low,2026-05-17 10:29:00
+TCK-10069,My database integration is failing with a timeout error: {error_msg}.,Technical Issue,Medium,2026-05-25 05:06:43
+TCK-10597,My account has been locked due to too many failed login attempts. Help!,Account Access,High,2026-05-06 06:02:44
+TCK-10803,Are your services compliant with GDPR and HIPAA regulations?,General Inquiry,Medium,2026-05-08 00:56:08
+TCK-10285,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,High,2026-05-10 09:16:58
+TCK-10185,Why was I charged $299.00 when my plan is supposed to be free trial?,Payment Problem,High,2026-05-23 17:07:17
+TCK-10938,I have some feedback about the user experience of the new dashboard interface.,General Inquiry,Low,2026-05-12 04:37:27
+TCK-10782,I want a full refund for order ID-9081273 because the product did not meet my expectations.,Refund Request,Medium,2026-04-30 14:05:03
+TCK-10435,I received the wrong items in my package. I ordered a mechanical keyboard but got a {item_b}.,Delivery Issue,High,2026-05-09 20:46:00
+TCK-10665,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-02 04:35:32
+TCK-10154,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Medium,2026-05-03 16:05:58
+TCK-10076,"The API endpoints are extremely slow, returning response times of over 10 seconds.",Technical Issue,High,2026-05-19 06:28:16
+TCK-10954,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-16 11:30:10
+TCK-10447,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,High,2026-05-18 07:45:02
+TCK-10189,My transactions are failing with payment error code {code}. What does this mean?,Payment Problem,Medium,2026-04-30 12:20:36
+TCK-10272,"I received a notification of automated renewal payment, but I wanted to cancel first.",Payment Problem,Medium,2026-05-26 01:28:48
+TCK-10237,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-06 07:39:26
+TCK-10488,How do I update my login email address? I no longer have access to my old email.,Account Access,Medium,2026-05-04 15:52:11
+TCK-10118,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Medium,2026-05-18 06:05:23
+TCK-10784,I did not sign up for this auto-renewal. Please cancel it and refund the charge.,Refund Request,High,2026-05-11 10:17:00
+TCK-10513,I am getting an 'Access Denied' error message when trying to view my profile page.,Account Access,Medium,2026-05-13 22:01:29
+TCK-10529,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-02 09:38:10
+TCK-10911,Do you plan to release a desktop application for macOS and Windows soon?,General Inquiry,Low,2026-05-11 15:49:31
+TCK-10127,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Low,2026-05-04 23:51:58
+TCK-10117,My screen goes blank when I click on the analytics tab.,Technical Issue,Low,2026-05-05 08:03:18
+TCK-10474,The shipment is delayed. It has been stuck at the sorting facility for 10 days.,Delivery Issue,Medium,2026-04-29 13:05:03
+TCK-10735,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,Medium,2026-04-30 08:43:40
+TCK-10058,Where can I find the API documentation for setting up authentication?,Technical Issue,Low,2026-05-07 18:33:41
+TCK-10765,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,Medium,2026-05-20 08:21:11
+TCK-10875,How does your subscription model compare to your competitor's offering?,General Inquiry,Low,2026-04-27 22:48:31
+TCK-10370,My package was returned to the sender. Can you please reship it to my office address?,Delivery Issue,Medium,2026-05-26 23:04:50
+TCK-10269,My transactions are failing with payment error code {code}. What does this mean?,Payment Problem,Medium,2026-05-26 22:12:35
+TCK-10047,Where can I find the API documentation for setting up authentication?,Technical Issue,Low,2026-05-27 01:18:01
+TCK-10350,Why does my tracking status say 'Address Undeliverable'? It is correct.,Delivery Issue,High,2026-05-13 05:43:20
+TCK-10196,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-18 15:35:03
+TCK-10960,Do you have an affiliate program or referral rewards system for existing users?,General Inquiry,Low,2026-05-19 14:17:58
+TCK-10800,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Medium,2026-05-26 12:16:06
+TCK-10705,The service was down for half the month. I demand a partial refund for the outage period.,Refund Request,High,2026-05-12 17:16:36
+TCK-10264,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-20 16:23:36
+TCK-10444,The shipment is delayed. It has been stuck at the sorting facility for 14 days.,Delivery Issue,Medium,2026-05-05 00:04:20
+TCK-10904,"Do you offer special discounts for educational institutions, non-profits, or students?",General Inquiry,Medium,2026-05-12 10:57:22
+TCK-10305,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Medium,2026-05-09 17:51:52
+TCK-10342,I received the wrong items in my package. I ordered a charging stand but got a {item_b}.,Delivery Issue,Medium,2026-05-01 09:22:21
+TCK-10928,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Low,2026-05-12 23:37:15
+TCK-10150,Is there a known service outage? None of our users can access the app features.,Technical Issue,High,2026-05-13 12:30:34
+TCK-10125,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Low,2026-05-09 14:31:18
+TCK-10754,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Low,2026-05-20 16:04:22
+TCK-10051,I found a bug in the settings page where it doesn't save the dark mode preference.,Technical Issue,Medium,2026-05-15 02:42:06
+TCK-10354,I received a damaged item. The box was torn and the product inside is broken.,Delivery Issue,High,2026-05-27 01:54:28
+TCK-10890,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-05-01 07:10:24
+TCK-10143,The website is down and throwing a 500 Internal Server error when I try to open the dashboard.,Technical Issue,High,2026-05-14 06:33:11
+TCK-10471,Do you ship to military bases or international PO boxes?,Delivery Issue,Low,2026-05-06 00:29:52
+TCK-10400,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-17 07:17:17
+TCK-10600,I want to delete my account permanently and remove all my personal details.,Account Access,Medium,2026-05-18 04:15:35
+TCK-10321,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-20 09:58:28
+TCK-10020,The app keeps crashing on iOS when I tap the dashboard tab. Please debug this.,Technical Issue,High,2026-05-15 04:51:32
+TCK-10775,How long does it take for a refund to show up on my credit card statement?,Refund Request,Medium,2026-05-22 06:25:44
+TCK-10758,I want a full refund for order ORDER-77492 because the product did not meet my expectations.,Refund Request,Medium,2026-05-08 23:06:39
+TCK-10774,"I cancelled my subscription last week, but I have not received my refund yet.",Refund Request,Medium,2026-05-25 19:12:53
+TCK-10408,"My package with tracking number USPS-984210984 was marked as delivered, but I haven't received it.",Delivery Issue,High,2026-05-09 07:34:36
+TCK-10538,I am unable to accept the organization invitation link; it says it has expired.,Account Access,Medium,2026-05-06 21:50:37
+TCK-10595,How do I update my login email address? I no longer have access to my old email.,Account Access,Low,2026-05-22 16:47:55
+TCK-10039,I found a bug in the settings page where it doesn't save the dark mode preference.,Technical Issue,Low,2026-05-24 08:21:12
+TCK-10176,I noticed an unauthorized charge of $15.00 on my bank statement from your company.,Payment Problem,High,2026-05-24 14:59:37
+TCK-10246,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-15 09:44:18
+TCK-10794,Where is my money? It has been over 10 days since my refund request was approved.,Refund Request,Medium,2026-05-23 22:07:24
+TCK-10828,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-26 00:22:59
+TCK-10722,Where is my money? It has been over 3 days since my refund request was approved.,Refund Request,High,2026-05-01 07:52:28
+TCK-10823,I have some feedback about the user experience of the new dashboard interface.,General Inquiry,Medium,2026-05-19 07:50:17
+TCK-10155,"The API endpoints are extremely slow, returning response times of over 30 seconds.",Technical Issue,Medium,2026-05-15 21:32:05
+TCK-10288,"I received a notification of automated renewal payment, but I wanted to cancel first.",Payment Problem,High,2026-05-03 12:40:52
+TCK-10801,I have some feedback about the user experience of the new dashboard interface.,General Inquiry,Low,2026-04-29 20:30:38
+TCK-10570,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-01 15:32:45
+TCK-10711,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,High,2026-05-05 21:34:14
+TCK-10018,The website is down and throwing a 404 Not Found error when I try to open the dashboard.,Technical Issue,High,2026-05-01 08:45:46
+TCK-10128,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Low,2026-05-05 09:07:36
+TCK-10323,I need to change my shipping address for order INV-6652 before it ships out.,Delivery Issue,High,2026-05-04 02:50:32
+TCK-10256,I am unable to remove my old credit card from the payment settings screen.,Payment Problem,Medium,2026-05-08 12:50:08
+TCK-10630,How do I update my login email address? I no longer have access to my old email.,Account Access,Medium,2026-05-15 09:36:40
+TCK-10926,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Low,2026-05-26 18:35:26
+TCK-10191,The promo code SAVE50 is not applying the discount at checkout. Please help.,Payment Problem,Low,2026-05-25 10:31:35
+TCK-10116,The website is down and throwing a 500 Internal Server error when I try to open the dashboard.,Technical Issue,High,2026-05-03 20:12:52
+TCK-10591,My account has been locked due to too many failed login attempts. Help!,Account Access,Medium,2026-05-18 16:53:01
+TCK-10181,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-09 11:51:13
+TCK-10302,I am unable to remove my old credit card from the payment settings screen.,Payment Problem,Medium,2026-05-17 11:23:59
+TCK-10859,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-15 14:36:32
+TCK-10683,Where is my money? It has been over 14 days since my refund request was approved.,Refund Request,Medium,2026-05-03 06:13:24
+TCK-10694,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-05-22 05:39:30
+TCK-10656,The service was down for half the month. I demand a partial refund for the outage period.,Refund Request,Medium,2026-05-17 04:55:50
+TCK-10634,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Low,2026-05-17 08:49:23
+TCK-10518,Is it possible to log in using our company SAML Single Sign-On (SSO)?,Account Access,Medium,2026-05-01 10:45:19
+TCK-10945,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-23 13:20:21
+TCK-10046,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Medium,2026-05-11 23:30:43
+TCK-10880,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-25 00:09:00
+TCK-10158,The server log shows a database connection pool depletion error. Urgent attention needed.,Technical Issue,High,2026-05-12 05:50:18
+TCK-10712,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-14 02:38:18
+TCK-10172,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-05-06 00:43:17
+TCK-10017,How do I configure the webhook integration for my custom domain?,Technical Issue,Medium,2026-04-30 20:50:10
+TCK-10512,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-11 05:23:36
+TCK-10049,The server log shows a database connection pool depletion error. Urgent attention needed.,Technical Issue,Medium,2026-05-23 05:42:19
+TCK-10932,Do you have an affiliate program or referral rewards system for existing users?,General Inquiry,Low,2026-05-24 20:43:55
+TCK-10934,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Low,2026-05-24 04:42:38
+TCK-10516,My IP address seems to be blocked from accessing the site. I get a 403 Forbidden error.,Account Access,High,2026-05-09 17:23:41
+TCK-10657,Where is my money? It has been over 10 days since my refund request was approved.,Refund Request,High,2026-04-30 09:36:08
+TCK-10481,My account has been locked due to too many failed login attempts. Help!,Account Access,High,2026-05-02 15:08:17
+TCK-10284,I want to update my billing information. How do I change my credit card details?,Payment Problem,Medium,2026-05-08 09:43:14
+TCK-10627,I am unable to accept the organization invitation link; it says it has expired.,Account Access,Medium,2026-05-08 09:03:32
+TCK-10226,I was double-billed for my subscription this month. Please investigate order {order_id}.,Payment Problem,Medium,2026-05-21 06:55:29
+TCK-10027,"The API endpoints are extremely slow, returning response times of over 5 seconds.",Technical Issue,Medium,2026-05-16 23:11:22
+TCK-10750,I purchased this product by mistake. I have not opened the packaging. Can I get a refund?,Refund Request,Medium,2026-05-06 20:50:52
+TCK-10438,The tracking link provided in the email is not working and shows an invalid page.,Delivery Issue,Medium,2026-05-15 13:57:49
+TCK-10913,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-09 06:36:50
+TCK-10365,Where is my order? The expected delivery date was yesterday and it has not arrived.,Delivery Issue,Low,2026-05-11 19:46:02
+TCK-10230,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,High,2026-05-23 14:48:55
+TCK-10038,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,High,2026-05-26 10:03:32
+TCK-10927,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-12 17:50:55
+TCK-10375,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,High,2026-05-03 20:54:16
+TCK-10470,Where is my order? The expected delivery date was yesterday and it has not arrived.,Delivery Issue,Medium,2026-04-27 20:48:16
+TCK-10929,I want to partner with your company. Who can I contact for business development?,General Inquiry,Low,2026-05-21 07:51:48
+TCK-10864,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-11 09:48:53
+TCK-10696,Where is my money? It has been over 10 days since my refund request was approved.,Refund Request,Medium,2026-05-15 08:57:59
+TCK-10195,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-05-08 04:44:41
+TCK-10905,Are your services compliant with GDPR and HIPAA regulations?,General Inquiry,Medium,2026-05-10 14:05:57
+TCK-10829,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-08 00:38:28
+TCK-10504,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-04-29 11:35:36
+TCK-10931,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Low,2026-05-16 13:36:04
+TCK-10796,The service was down for half the month. I demand a partial refund for the outage period.,Refund Request,Medium,2026-05-05 00:31:41
+TCK-10580,How do I update my login email address? I no longer have access to my old email.,Account Access,Medium,2026-05-05 23:47:32
+TCK-10930,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-13 07:29:00
+TCK-10163,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,High,2026-05-22 12:20:37
+TCK-10673,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-07 22:27:36
+TCK-10153,I am getting a syntax error on line 315 when running the latest update.,Technical Issue,Medium,2026-05-17 00:37:44
+TCK-10658,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Medium,2026-05-20 23:59:31
+TCK-10671,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-21 15:16:37
+TCK-10723,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,Low,2026-05-09 22:34:38
+TCK-10112,My database integration is failing with a timeout error: {error_msg}.,Technical Issue,High,2026-05-26 20:28:35
+TCK-10227,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-15 01:46:41
+TCK-10659,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-26 22:36:32
+TCK-10104,The server log shows a database connection pool depletion error. Urgent attention needed.,Technical Issue,High,2026-05-14 10:25:24
+TCK-10422,Can I schedule a specific delivery window for my package next week?,Delivery Issue,Medium,2026-05-27 08:27:00
+TCK-10420,Do you ship to military bases or international PO boxes?,Delivery Issue,Low,2026-05-15 01:36:16
+TCK-10718,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-10 18:23:59
+TCK-10587,I am getting an 'Access Denied' error message when trying to view my profile page.,Account Access,Low,2026-05-23 20:28:30
+TCK-10925,Do you have an affiliate program or referral rewards system for existing users?,General Inquiry,Low,2026-05-26 08:18:59
+TCK-10120,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Low,2026-05-04 17:27:33
+TCK-10054,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,High,2026-05-21 02:01:06
+TCK-10152,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Low,2026-05-22 02:38:20
+TCK-10404,Can I schedule a specific delivery window for my package next week?,Delivery Issue,Low,2026-05-14 21:41:02
+TCK-10907,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Low,2026-05-24 10:07:03
+TCK-10208,I was double-billed for my subscription this month. Please investigate order {order_id}.,Payment Problem,High,2026-04-30 00:28:57
+TCK-10809,I have some feedback about the user experience of the new dashboard interface.,General Inquiry,Low,2026-05-17 13:37:52
+TCK-10869,I want to partner with your company. Who can I contact for business development?,General Inquiry,Low,2026-05-10 11:15:16
+TCK-10009,I am getting a syntax error on line 42 when running the latest update.,Technical Issue,Medium,2026-05-05 05:48:54
+TCK-10824,Do you plan to release a desktop application for macOS and Windows soon?,General Inquiry,Low,2026-05-23 11:51:33
+TCK-10037,The system is unresponsive and all requests are failing.,Technical Issue,High,2026-05-26 10:39:55
+TCK-10453,I received a damaged item. The box was torn and the product inside is broken.,Delivery Issue,Medium,2026-05-24 23:36:37
+TCK-10652,Where is my money? It has been over 30 days since my refund request was approved.,Refund Request,High,2026-05-25 06:23:12
+TCK-10254,The promo code DISCOUNT10 is not applying the discount at checkout. Please help.,Payment Problem,Low,2026-05-22 23:02:41
+TCK-10304,I am unable to remove my old credit card from the payment settings screen.,Payment Problem,Low,2026-04-29 06:33:13
+TCK-10714,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-05-09 11:00:51
+TCK-10572,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Low,2026-05-22 03:13:18
+TCK-10624,My IP address seems to be blocked from accessing the site. I get a 403 Forbidden error.,Account Access,High,2026-04-30 15:27:29
+TCK-10680,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-05-15 02:10:09
+TCK-10690,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,High,2026-05-26 22:08:35
+TCK-10263,"My account has been suspended due to a payment failure, but I updated my card details.",Payment Problem,High,2026-04-29 23:39:24
+TCK-10611,I forgot my password and the reset link is not arriving in my email inbox.,Account Access,Medium,2026-05-19 07:59:47
+TCK-10298,"I received a notification of automated renewal payment, but I wanted to cancel first.",Payment Problem,High,2026-05-25 21:45:25
+TCK-10415,The shipment is delayed. It has been stuck at the sorting facility for 30 days.,Delivery Issue,Medium,2026-05-03 21:21:37
+TCK-10151,How do I configure the webhook integration for my custom domain?,Technical Issue,Medium,2026-05-03 12:59:51
+TCK-10756,Where is my money? It has been over 10 days since my refund request was approved.,Refund Request,High,2026-05-10 10:52:10
+TCK-10641,The refund went to my expired card. How can I redirect it to my new bank account?,Refund Request,High,2026-05-04 22:04:28
+TCK-10852,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Medium,2026-05-24 00:34:16
+TCK-10551,My user account role was changed accidentally and I lost admin privileges.,Account Access,High,2026-04-30 01:50:50
+TCK-10759,I want a full refund for order ORD-2026-9832 because the product did not meet my expectations.,Refund Request,Medium,2026-05-05 05:52:55
+TCK-10489,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,High,2026-05-09 22:01:23
+TCK-10148,The server log shows a database connection pool depletion error. Urgent attention needed.,Technical Issue,Medium,2026-05-23 15:08:26
+TCK-10147,I am getting a syntax error on line 42 when running the latest update.,Technical Issue,Medium,2026-04-27 13:46:08
+TCK-10789,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-05-23 16:07:44
+TCK-10893,Do you plan to release a desktop application for macOS and Windows soon?,General Inquiry,Medium,2026-05-26 20:52:16
+TCK-10708,I did not sign up for this auto-renewal. Please cancel it and refund the charge.,Refund Request,High,2026-04-30 12:21:41
+TCK-10660,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Medium,2026-05-12 23:49:45
+TCK-10349,Do you ship to military bases or international PO boxes?,Delivery Issue,Low,2026-05-12 00:42:06
+TCK-10464,The shipment is delayed. It has been stuck at the sorting facility for 7 days.,Delivery Issue,Medium,2026-05-11 05:48:16
+TCK-10326,Where is my order? The expected delivery date was yesterday and it has not arrived.,Delivery Issue,Medium,2026-05-25 23:37:50
+TCK-10187,I want to update my billing information. How do I change my credit card details?,Payment Problem,Low,2026-05-07 21:04:18
+TCK-10124,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Low,2026-04-29 10:16:46
+TCK-10818,Do you plan to release a desktop application for macOS and Windows soon?,General Inquiry,Low,2026-05-04 11:58:50
+TCK-10609,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-15 06:36:07
+TCK-10144,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Low,2026-05-18 16:14:03
+TCK-10920,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-26 07:37:59
+TCK-10198,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,High,2026-05-17 02:51:42
+TCK-10610,How do I update my login email address? I no longer have access to my old email.,Account Access,High,2026-05-25 00:41:11
+TCK-10280,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-19 12:47:00
+TCK-10294,Why was I charged $150.00 when my plan is supposed to be free trial?,Payment Problem,Medium,2026-04-28 11:58:07
+TCK-10401,Where is my order? The expected delivery date was yesterday and it has not arrived.,Delivery Issue,High,2026-05-15 11:29:50
+TCK-10123,My database integration is failing with a timeout error: {error_msg}.,Technical Issue,High,2026-05-15 04:38:54
+TCK-10184,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Medium,2026-05-11 08:41:45
+TCK-10203,I am unable to remove my old credit card from the payment settings screen.,Payment Problem,Medium,2026-04-29 22:23:04
+TCK-10439,My package was returned to the sender. Can you please reship it to my office address?,Delivery Issue,High,2026-04-30 09:40:53
+TCK-10247,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-14 04:18:18
+TCK-10416,"My package with tracking number DHL-7739281 was marked as delivered, but I haven't received it.",Delivery Issue,High,2026-05-09 01:00:32
+TCK-10733,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-05-20 14:01:43
+TCK-10736,I did not sign up for this auto-renewal. Please cancel it and refund the charge.,Refund Request,Medium,2026-05-25 08:42:44
+TCK-10851,Are your services compliant with GDPR and HIPAA regulations?,General Inquiry,Medium,2026-05-14 14:06:48
+TCK-10130,The website is down and throwing a 404 Not Found error when I try to open the dashboard.,Technical Issue,High,2026-05-13 14:49:21
+TCK-10638,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-24 06:06:49
+TCK-10403,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-15 07:46:29
+TCK-10752,The refund went to my expired card. How can I redirect it to my new bank account?,Refund Request,Medium,2026-05-13 09:51:39
+TCK-10738,I did not sign up for this auto-renewal. Please cancel it and refund the charge.,Refund Request,Low,2026-05-17 18:40:11
+TCK-10912,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Low,2026-05-01 14:28:50
+TCK-10220,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-09 06:44:19
+TCK-10642,Where is my money? It has been over 5 days since my refund request was approved.,Refund Request,High,2026-05-08 10:29:25
+TCK-10878,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-02 02:54:11
+TCK-10854,I have some feedback about the user experience of the new dashboard interface.,General Inquiry,Low,2026-05-22 22:14:17
+TCK-10874,"Do you offer special discounts for educational institutions, non-profits, or students?",General Inquiry,Low,2026-05-15 19:13:58
+TCK-10882,I have some feedback about the user experience of the new dashboard interface.,General Inquiry,Low,2026-05-23 20:28:30
+TCK-10625,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Low,2026-05-12 01:16:24
+TCK-10804,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-04-30 05:33:38
+TCK-10811,Do you offer live training webinars or video tutorials for onboarding?,General Inquiry,Low,2026-05-05 23:50:36
+TCK-10387,The shipment is delayed. It has been stuck at the sorting facility for 10 days.,Delivery Issue,Medium,2026-05-10 05:14:19
+TCK-10933,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-23 23:30:09
+TCK-10510,I forgot my password and the reset link is not arriving in my email inbox.,Account Access,High,2026-05-18 17:49:26
+TCK-10268,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-03 05:48:16
+TCK-10785,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-05-04 01:35:04
+TCK-10442,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-04-29 23:44:15
+TCK-10497,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-20 06:07:52
+TCK-10113,"The API endpoints are extremely slow, returning response times of over 15 seconds.",Technical Issue,High,2026-05-10 07:21:43
+TCK-10692,I did not sign up for this auto-renewal. Please cancel it and refund the charge.,Refund Request,Medium,2026-05-05 09:07:37
+TCK-10233,"My account has been suspended due to a payment failure, but I updated my card details.",Payment Problem,Medium,2026-05-01 16:46:05
+TCK-10834,Where can I read reviews or testimonials from other enterprise customers?,General Inquiry,Low,2026-05-26 19:58:38
+TCK-10608,My IP address seems to be blocked from accessing the site. I get a 403 Forbidden error.,Account Access,Medium,2026-04-29 04:20:32
+TCK-10672,I want a full refund for order ORD-2026-9832 because the product did not meet my expectations.,Refund Request,Low,2026-05-22 00:41:02
+TCK-10374,Where is my order? The expected delivery date was yesterday and it has not arrived.,Delivery Issue,Medium,2026-04-29 02:40:15
+TCK-10942,Are your services compliant with GDPR and HIPAA regulations?,General Inquiry,Low,2026-05-23 10:22:54
+TCK-10808,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-04 10:42:32
+TCK-10234,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-09 07:55:12
+TCK-10753,"I cancelled my subscription last week, but I have not received my refund yet.",Refund Request,Medium,2026-05-02 02:55:49
+TCK-10677,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-05-10 07:55:54
+TCK-10318,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-04 23:11:16
+TCK-10649,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Medium,2026-05-26 20:50:11
+TCK-10411,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-13 10:35:53
+TCK-10958,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Low,2026-05-01 15:49:36
+TCK-10710,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,High,2026-05-20 17:08:28
+TCK-10359,Why does my tracking status say 'Address Undeliverable'? It is correct.,Delivery Issue,High,2026-05-24 00:37:53
+TCK-10259,I was double-billed for my subscription this month. Please investigate order {order_id}.,Payment Problem,High,2026-05-03 14:55:29
+TCK-10745,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,High,2026-05-04 00:09:10
+TCK-10628,My account has been locked due to too many failed login attempts. Help!,Account Access,Medium,2026-05-04 05:36:06
+TCK-10633,My account has been locked due to too many failed login attempts. Help!,Account Access,High,2026-05-20 17:29:01
+TCK-10283,I paid for the premium plan but my account is still showing the basic status.,Payment Problem,Medium,2026-05-07 02:16:28
+TCK-10377,I received a damaged item. The box was torn and the product inside is broken.,Delivery Issue,High,2026-05-23 16:15:15
+TCK-10385,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-15 05:57:26
+TCK-10225,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-14 01:21:42
+TCK-10915,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Medium,2026-05-12 02:38:31
+TCK-10817,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-05-09 04:32:48
+TCK-10473,Can I schedule a specific delivery window for my package next week?,Delivery Issue,Low,2026-05-14 16:25:59
+TCK-10348,My package was returned to the sender. Can you please reship it to my office address?,Delivery Issue,Medium,2026-05-02 08:53:52
+TCK-10506,My IP address seems to be blocked from accessing the site. I get a 403 Forbidden error.,Account Access,High,2026-05-26 20:40:53
+TCK-10640,I am getting an 'Access Denied' error message when trying to view my profile page.,Account Access,Medium,2026-04-30 04:21:33
+TCK-10948,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Low,2026-04-29 15:24:28
+TCK-10891,How does your subscription model compare to your competitor's offering?,General Inquiry,Low,2026-05-14 06:45:14
+TCK-10868,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Medium,2026-05-23 01:09:51
+TCK-10620,How do I log out of all active sessions on other devices?,Account Access,Low,2026-05-21 08:05:17
+TCK-10820,How does your subscription model compare to your competitor's offering?,General Inquiry,Low,2026-05-17 17:03:55
+TCK-10646,Where is my money? It has been over 5 days since my refund request was approved.,Refund Request,Medium,2026-05-27 07:39:33
+TCK-10812,I have some feedback about the user experience of the new dashboard interface.,General Inquiry,Low,2026-05-24 11:24:41
+TCK-10557,I want to delete my account permanently and remove all my personal details.,Account Access,Low,2026-05-20 10:14:54
+TCK-10919,Do you have an affiliate program or referral rewards system for existing users?,General Inquiry,Low,2026-05-09 11:05:48
+TCK-10578,I am unable to accept the organization invitation link; it says it has expired.,Account Access,Medium,2026-05-13 15:12:39
+TCK-10086,I am getting a syntax error on line 12 when running the latest update.,Technical Issue,Medium,2026-05-24 11:18:56
+TCK-10243,The promo code SPRINGCLEAN is not applying the discount at checkout. Please help.,Payment Problem,Low,2026-05-21 07:38:48
+TCK-10699,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-05-25 13:46:12
+TCK-10160,How do I configure the webhook integration for my custom domain?,Technical Issue,Low,2026-05-20 01:32:56
+TCK-10525,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Low,2026-05-15 02:15:19
+TCK-10036,Where can I find the API documentation for setting up authentication?,Technical Issue,Low,2026-05-05 06:11:28
+TCK-10541,I am unable to accept the organization invitation link; it says it has expired.,Account Access,Medium,2026-05-23 02:20:01
+TCK-10171,I noticed an unauthorized charge of $49.00 on my bank statement from your company.,Payment Problem,High,2026-05-02 15:58:54
+TCK-10655,Where is my money? It has been over 30 days since my refund request was approved.,Refund Request,Medium,2026-05-20 22:28:12
+TCK-10853,Are your services compliant with GDPR and HIPAA regulations?,General Inquiry,Medium,2026-05-23 19:26:01
+TCK-10873,I have some feedback about the user experience of the new dashboard interface.,General Inquiry,Low,2026-04-29 00:42:49
+TCK-10902,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-04 23:32:39
+TCK-10906,"Do you offer special discounts for educational institutions, non-profits, or students?",General Inquiry,Medium,2026-05-06 14:07:33
+TCK-10734,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-11 10:27:48
+TCK-10096,"The API endpoints are extremely slow, returning response times of over 45 seconds.",Technical Issue,Medium,2026-05-01 11:18:58
+TCK-10564,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,High,2026-05-19 16:22:28
+TCK-10241,Why was I charged $49.00 when my plan is supposed to be free trial?,Payment Problem,High,2026-05-17 05:19:18
+TCK-10743,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-05-13 18:09:03
+TCK-10575,I want to delete my account permanently and remove all my personal details.,Account Access,Low,2026-05-14 19:50:35
+TCK-10691,I did not sign up for this auto-renewal. Please cancel it and refund the charge.,Refund Request,High,2026-05-13 09:54:23
+TCK-10461,"My package with tracking number USPS-984210984 was marked as delivered, but I haven't received it.",Delivery Issue,High,2026-05-18 01:48:41
+TCK-10554,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,High,2026-05-02 07:14:19
+TCK-10842,Do you have an affiliate program or referral rewards system for existing users?,General Inquiry,Low,2026-04-29 17:03:39
+TCK-10207,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-20 07:44:44
+TCK-10393,The delivery driver left the package in the rain and the contents are ruined.,Delivery Issue,High,2026-05-04 06:39:02
+TCK-10795,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-05-08 15:22:35
+TCK-10398,The tracking link provided in the email is not working and shows an invalid page.,Delivery Issue,Low,2026-05-04 23:49:51
+TCK-10767,I purchased this product by mistake. I have not opened the packaging. Can I get a refund?,Refund Request,Medium,2026-05-26 09:58:21
+TCK-10814,I have some feedback about the user experience of the new dashboard interface.,General Inquiry,Low,2026-05-22 22:50:32
+TCK-10218,I was charged taxes even though my organization is tax-exempt. Here is our certificate.,Payment Problem,Medium,2026-05-15 17:03:46
+TCK-10005,The website is down and throwing a 500 Internal Server error when I try to open the dashboard.,Technical Issue,High,2026-05-22 00:34:48
+TCK-10769,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-15 01:18:30
+TCK-10643,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,Low,2026-05-22 16:21:30
+TCK-10860,What are your business hours and customer support availability during holidays?,General Inquiry,Low,2026-05-27 10:05:44
+TCK-10613,The login page is reloading indefinitely when I enter my correct password.,Account Access,High,2026-05-15 07:19:34
+TCK-10739,I did not sign up for this auto-renewal. Please cancel it and refund the charge.,Refund Request,Medium,2026-04-29 06:08:15
+TCK-10547,I am unable to accept the organization invitation link; it says it has expired.,Account Access,High,2026-05-19 07:17:36
+TCK-10726,I want to dispute this charge and request a refund because the service is unusable.,Refund Request,High,2026-05-02 19:03:24
+TCK-10684,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Low,2026-05-16 14:43:46
+TCK-10099,"The API endpoints are extremely slow, returning response times of over 15 seconds.",Technical Issue,High,2026-05-16 16:55:21
+TCK-10805,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Low,2026-05-11 12:48:53
+TCK-10728,The service was down for half the month. I demand a partial refund for the outage period.,Refund Request,High,2026-05-23 06:30:24
+TCK-10574,I forgot my password and the reset link is not arriving in my email inbox.,Account Access,Medium,2026-05-15 14:43:38
+TCK-10407,The delivery driver left the package in the rain and the contents are ruined.,Delivery Issue,High,2026-05-26 11:31:26
+TCK-10503,The login page is reloading indefinitely when I enter my correct password.,Account Access,Medium,2026-05-16 03:45:11
+TCK-10048,"The API endpoints are extremely slow, returning response times of over 10 seconds.",Technical Issue,High,2026-05-05 08:01:00
+TCK-10033,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Medium,2026-05-25 19:39:49
+TCK-10780,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-04-27 15:18:42
+TCK-10201,I was charged taxes even though my organization is tax-exempt. Here is our certificate.,Payment Problem,Medium,2026-04-28 19:22:29
+TCK-10135,Is there a known service outage? None of our users can access the app features.,Technical Issue,High,2026-05-08 12:57:59
+TCK-10028,I am getting a syntax error on line 42 when running the latest update.,Technical Issue,Medium,2026-05-25 00:36:40
+TCK-10844,What are your business hours and customer support availability during holidays?,General Inquiry,Low,2026-05-25 20:14:42
+TCK-10231,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-05-18 15:16:46
+TCK-10490,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,High,2026-05-04 21:54:17
+TCK-10773,I am eligible for your 30-day money-back guarantee. Please initiate my refund.,Refund Request,Low,2026-05-18 22:34:48
+TCK-10379,Can I schedule a specific delivery window for my package next week?,Delivery Issue,Low,2026-05-05 11:30:24
+TCK-10289,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-17 00:45:18
+TCK-10419,Can I schedule a specific delivery window for my package next week?,Delivery Issue,Medium,2026-04-30 13:50:56
+TCK-10675,Where is my money? It has been over 10 days since my refund request was approved.,Refund Request,High,2026-05-20 08:04:19
+TCK-10392,The delivery driver left the package in the rain and the contents are ruined.,Delivery Issue,Medium,2026-05-12 03:52:32
+TCK-10593,My user account role was changed accidentally and I lost admin privileges.,Account Access,Medium,2026-05-13 22:48:17
+TCK-10499,The login page is reloading indefinitely when I enter my correct password.,Account Access,High,2026-05-22 02:53:20
+TCK-10139,The app keeps crashing on iOS when I tap the dashboard tab. Please debug this.,Technical Issue,Medium,2026-05-23 12:32:06
+TCK-10063,Is there a known service outage? None of our users can access the app features.,Technical Issue,High,2026-05-24 09:09:50
+TCK-10472,I received a damaged item. The box was torn and the product inside is broken.,Delivery Issue,High,2026-05-08 15:53:49
+TCK-10648,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-05-04 23:26:52
+TCK-10129,The system is unresponsive and all requests are failing.,Technical Issue,High,2026-05-17 12:09:23
+TCK-10937,Do you plan to release a desktop application for macOS and Windows soon?,General Inquiry,Low,2026-05-17 08:28:59
+TCK-10521,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-01 14:30:12
+TCK-10839,Where can I read reviews or testimonials from other enterprise customers?,General Inquiry,Low,2026-05-02 06:41:07
+TCK-10065,I cannot upload files larger than {size}. Is there a system limitation?,Technical Issue,Low,2026-05-08 14:32:06
+TCK-10813,Are your services compliant with GDPR and HIPAA regulations?,General Inquiry,High,2026-05-14 05:04:15
+TCK-10015,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,Medium,2026-05-15 20:49:23
+TCK-10157,How do I configure the webhook integration for my custom domain?,Technical Issue,Low,2026-05-17 04:54:37
+TCK-10041,My screen goes blank when I click on the analytics tab.,Technical Issue,Medium,2026-05-10 10:40:20
+TCK-10493,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-25 14:55:40
+TCK-10380,Where is my order? The expected delivery date was yesterday and it has not arrived.,Delivery Issue,Low,2026-05-20 21:11:31
+TCK-10188,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-13 13:18:12
+TCK-10764,I want to dispute this charge and request a refund because the service is unusable.,Refund Request,Medium,2026-05-15 15:06:11
+TCK-10217,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-12 15:15:18
+TCK-10792,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-05-08 07:15:05
+TCK-10053,"The API endpoints are extremely slow, returning response times of over 5 seconds.",Technical Issue,High,2026-05-25 00:49:02
+TCK-10338,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-18 20:47:33
+TCK-10749,I want to dispute this charge and request a refund because the service is unusable.,Refund Request,High,2026-05-13 20:33:45
+TCK-10720,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,Medium,2026-05-16 15:27:44
+TCK-10725,The refund went to my expired card. How can I redirect it to my new bank account?,Refund Request,Medium,2026-05-24 18:35:49
+TCK-10296,I was charged taxes even though my organization is tax-exempt. Here is our certificate.,Payment Problem,High,2026-05-05 23:54:38
+TCK-10702,You promised a refund for the shipping fee since delivery was extremely late.,Refund Request,Medium,2026-05-15 22:45:08
+TCK-10252,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-06 11:30:49
+TCK-10727,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-05-09 02:34:56
+TCK-10462,Do you ship to military bases or international PO boxes?,Delivery Issue,Low,2026-05-17 14:21:27
+TCK-10456,The shipment is delayed. It has been stuck at the sorting facility for 30 days.,Delivery Issue,Medium,2026-05-15 18:05:48
+TCK-10957,What are your business hours and customer support availability during holidays?,General Inquiry,Low,2026-05-11 20:00:07
+TCK-10816,Can you provide me with a list of features included in the enterprise tier?,General Inquiry,Medium,2026-05-06 10:01:59
+TCK-10863,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Medium,2026-05-23 04:36:53
+TCK-10270,I was charged taxes even though my organization is tax-exempt. Here is our certificate.,Payment Problem,Medium,2026-05-08 10:44:35
+TCK-10202,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,Medium,2026-05-04 01:53:59
+TCK-10162,My transactions are failing with payment error code {code}. What does this mean?,Payment Problem,Medium,2026-05-05 17:30:12
+TCK-10556,I am unable to accept the organization invitation link; it says it has expired.,Account Access,High,2026-04-29 08:25:30
+TCK-10730,"I cancelled my subscription last week, but I have not received my refund yet.",Refund Request,Medium,2026-05-20 10:11:20
+TCK-10402,I need to change my shipping address for order ID-9081273 before it ships out.,Delivery Issue,High,2026-05-08 22:53:23
+TCK-10703,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Medium,2026-05-09 05:58:41
+TCK-10477,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,High,2026-05-17 18:26:50
+TCK-10822,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-13 12:34:58
+TCK-10772,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-05-05 11:29:53
+TCK-10106,Is there a known service outage? None of our users can access the app features.,Technical Issue,High,2026-05-18 18:19:14
+TCK-10566,The login page is reloading indefinitely when I enter my correct password.,Account Access,Medium,2026-05-22 12:15:17
+TCK-10390,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,Medium,2026-05-24 17:53:08
+TCK-10002,"The API endpoints are extremely slow, returning response times of over 10 seconds.",Technical Issue,High,2026-05-02 11:12:50
+TCK-10899,I have some feedback about the user experience of the new dashboard interface.,General Inquiry,Low,2026-05-11 19:56:26
+TCK-10943,How does your subscription model compare to your competitor's offering?,General Inquiry,Low,2026-05-17 19:09:15
+TCK-10562,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Low,2026-05-11 11:27:40
+TCK-10081,Where can I find the API documentation for setting up authentication?,Technical Issue,Medium,2026-05-02 00:27:27
+TCK-10206,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-17 22:57:26
+TCK-10035,The server log shows a database connection pool depletion error. Urgent attention needed.,Technical Issue,High,2026-04-29 18:41:35
+TCK-10776,How long does it take for a refund to show up on my credit card statement?,Refund Request,Low,2026-05-19 12:05:07
+TCK-10509,How do I log out of all active sessions on other devices?,Account Access,Medium,2026-05-05 20:50:39
+TCK-10428,Can I schedule a specific delivery window for my package next week?,Delivery Issue,Low,2026-05-15 23:35:03
+TCK-10455,How can I track my shipment? I did not receive a tracking number.,Delivery Issue,Low,2026-04-28 23:31:00
+TCK-10367,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-04-29 20:56:21
+TCK-10092,My database integration is failing with a timeout error: {error_msg}.,Technical Issue,High,2026-05-22 03:27:42
+TCK-10340,How can I track my shipment? I did not receive a tracking number.,Delivery Issue,Medium,2026-05-04 23:38:32
+TCK-10565,My account has been locked due to too many failed login attempts. Help!,Account Access,High,2026-05-21 18:08:30
+TCK-10346,The shipment is delayed. It has been stuck at the sorting facility for 5 days.,Delivery Issue,Medium,2026-05-11 10:37:09
+TCK-10777,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Medium,2026-05-19 16:00:26
+TCK-10242,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-09 03:47:46
+TCK-10014,I am getting a syntax error on line 42 when running the latest update.,Technical Issue,Medium,2026-05-23 12:32:58
+TCK-10316,Can I get an invoice for my payment on {date}? My accounting department needs it.,Payment Problem,Low,2026-05-24 07:13:05
+TCK-10601,I think my account was hacked. I see logins from unknown locations.,Account Access,High,2026-05-14 13:22:49
+TCK-10388,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,High,2026-05-15 12:35:48
+TCK-10274,I was charged taxes even though my organization is tax-exempt. Here is our certificate.,Payment Problem,Low,2026-05-02 07:24:50
+TCK-10167,I noticed an unauthorized charge of $49.00 on my bank statement from your company.,Payment Problem,High,2026-05-20 13:22:21
+TCK-10841,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-05-07 08:27:33
+TCK-10953,How does your subscription model compare to your competitor's offering?,General Inquiry,Low,2026-05-25 09:59:47
+TCK-10647,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,High,2026-05-05 16:16:25
+TCK-10819,Could you explain the difference between the Basic and Pro plans?,General Inquiry,Low,2026-04-30 06:56:07
+TCK-10485,I am unable to accept the organization invitation link; it says it has expired.,Account Access,High,2026-05-22 06:33:17
+TCK-10941,"Do you offer special discounts for educational institutions, non-profits, or students?",General Inquiry,Low,2026-05-26 12:26:31
+TCK-10505,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-25 05:49:36
+TCK-10832,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-03 04:28:54
+TCK-10244,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-02 00:12:49
+TCK-10567,The login page is reloading indefinitely when I enter my correct password.,Account Access,High,2026-05-04 11:04:39
+TCK-10876,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-21 18:10:33
+TCK-10563,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,High,2026-04-29 19:25:50
+TCK-10687,The service was down for half the month. I demand a partial refund for the outage period.,Refund Request,Medium,2026-05-16 23:26:54
+TCK-10190,Why was I charged $15.00 when my plan is supposed to be free trial?,Payment Problem,High,2026-05-25 20:18:01
+TCK-10783,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,Low,2026-04-30 20:12:42
+TCK-10700,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-04-29 23:37:54
+TCK-10476,I want to add special delivery instructions for the courier.,Delivery Issue,Low,2026-05-18 07:57:03
+TCK-10682,"My order was cancelled by the merchant, but I still see the charge. When will I get a refund?",Refund Request,High,2026-05-24 04:25:42
+TCK-10511,Can I share my login credentials with my team members or do they need separate accounts?,Account Access,Low,2026-05-27 02:16:24
+TCK-10059,The page layout is distorted on mobile devices. The text overlaps.,Technical Issue,Low,2026-05-07 06:09:23
+TCK-10475,The tracking link provided in the email is not working and shows an invalid page.,Delivery Issue,Medium,2026-05-01 06:30:54
+TCK-10561,I want to enable two-factor authentication (2FA) for extra security. Where is the setting?,Account Access,Low,2026-05-27 01:11:43
+TCK-10857,Can I download your product brochure and pricing comparison sheet?,General Inquiry,Low,2026-05-08 17:26:17
+TCK-10748,Can I get a refund? I accidentally bought the annual plan instead of the monthly plan.,Refund Request,Medium,2026-05-09 23:32:02
+TCK-10253,Why was I charged $99.99 when my plan is supposed to be free trial?,Payment Problem,Medium,2026-05-10 21:56:38
+TCK-10022,My screen goes blank when I click on the analytics tab.,Technical Issue,High,2026-04-30 22:59:18
+TCK-10314,My credit card was declined multiple times although there are sufficient funds.,Payment Problem,High,2026-05-27 01:11:07
+TCK-10460,I received a damaged item. The box was torn and the product inside is broken.,Delivery Issue,High,2026-05-27 11:37:56
+TCK-10161,Does your payment gateway support Google Pay or Apple Pay in Europe?,Payment Problem,Low,2026-05-07 20:46:43
+TCK-10277,Why was I charged $99.99 when my plan is supposed to be free trial?,Payment Problem,Medium,2026-05-05 02:10:20
+TCK-10192,I want to update my billing information. How do I change my credit card details?,Payment Problem,Low,2026-05-14 13:37:38
+TCK-10386,The shipment is delayed. It has been stuck at the sorting facility for 10 days.,Delivery Issue,High,2026-05-23 12:57:02
+TCK-10806,Where is your company located? Do you have local offices in my city?,General Inquiry,Low,2026-05-25 11:00:56
+TCK-10414,I received a damaged item. The box was torn and the product inside is broken.,Delivery Issue,Medium,2026-05-05 23:06:08
+TCK-10492,I think my account was hacked. I see logins from unknown locations.,Account Access,Medium,2026-05-21 11:29:12
+TCK-10344,The tracking link provided in the email is not working and shows an invalid page.,Delivery Issue,Low,2026-05-21 04:17:55
+TCK-10770,"I cancelled my subscription last week, but I have not received my refund yet.",Refund Request,Low,2026-05-02 22:31:52
+TCK-10309,I want to update my billing information. How do I change my credit card details?,Payment Problem,Medium,2026-05-22 15:49:27
+TCK-10662,I was billed after my account cancellation. I want my money refunded immediately.,Refund Request,High,2026-05-15 11:30:33
+TCK-10131,The system is unresponsive and all requests are failing.,Technical Issue,High,2026-05-09 12:56:03
+TCK-10664,The service was down for half the month. I demand a partial refund for the outage period.,Refund Request,Medium,2026-05-10 11:25:32
+TCK-10872,Is there a physical store where I can view your products in person?,General Inquiry,Low,2026-05-01 09:43:26
+TCK-10100,My database integration is failing with a timeout error: {error_msg}.,Technical Issue,High,2026-05-12 01:19:13
+TCK-10373,The delivery driver left the package in the rain and the contents are ruined.,Delivery Issue,High,2026-04-29 09:43:45
+TCK-10088,"The API endpoints are extremely slow, returning response times of over 15 seconds.",Technical Issue,High,2026-04-30 07:56:11
+TCK-10459,Only half of my order was delivered. The other items are missing from the box.,Delivery Issue,High,2026-04-30 01:05:32
+TCK-10331,Why does my tracking status say 'Address Undeliverable'? It is correct.,Delivery Issue,Medium,2026-05-06 15:35:40
+TCK-10215,I noticed an unauthorized charge of $150.00 on my bank statement from your company.,Payment Problem,High,2026-05-03 01:14:20
+TCK-10467,I need to change my shipping address for order ID-9081273 before it ships out.,Delivery Issue,Medium,2026-04-30 03:37:27
+TCK-10122,How do I configure the webhook integration for my custom domain?,Technical Issue,Low,2026-05-18 08:32:11
+TCK-10615,I lost my 2FA authentication device and cannot generate codes to log in.,Account Access,Medium,2026-04-28 17:59:23
+TCK-10021,My database integration is failing with a timeout error: {error_msg}.,Technical Issue,High,2026-05-07 15:53:31
+TCK-10701,Can the refund be credited back as store credit or discount coupons instead?,Refund Request,Low,2026-05-22 22:34:24
+TCK-10072,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,Medium,2026-05-14 16:35:06
+TCK-10107,Where can I find the API documentation for setting up authentication?,Technical Issue,Low,2026-05-12 04:15:23
+TCK-10271,Can you split my subscription payment between two different credit cards?,Payment Problem,Low,2026-05-19 08:41:09
+TCK-10861,Where can I read reviews or testimonials from other enterprise customers?,General Inquiry,Low,2026-05-21 04:11:24
+TCK-10436,I received the wrong items in my package. I ordered a wireless headphones but got a {item_b}.,Delivery Issue,Medium,2026-05-20 12:21:38
+TCK-10103,I encountered a critical crash while trying to export my reports. Please fix this bug.,Technical Issue,High,2026-05-07 20:08:28
